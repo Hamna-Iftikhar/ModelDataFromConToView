@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    var emp = ViewData["EmployeeData"] as Employee;
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<br />
+<h2>Employee Details from Controller to View using ViewData</h2>
+
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Employee Name</th>
+            <th>Desination </th>
+            <th>Salary</th>
+        </tr>
+        <tr>
+            <td>@emp.EmpName</td>
+            <td>@emp.Designation</td>
+            <td>@emp.Salary</td>
+        </tr>
+	</table>

@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+	var emp = ViewBag.EmployeeList;
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Use this page to detail your site's privacy policy.</p>
+
+<h2>Employee Details from Controller to View using ViewBag</h2>
+	<table border="1" cellpadding="5" cellspacing="0">
+		<tr>
+			<th>Employee Name</th>
+			<th>Desination </th>
+			<th>Salary</th>
+		</tr>
+	@foreach(var emps in emp)
+	{
+		<tr>
+			<td>@emps.EmpName</td>
+			<td>@emps.Designation</td>
+			<td>@emps.Salary</td>
+		</tr>
+	}
+</table>
